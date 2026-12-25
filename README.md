@@ -2,6 +2,10 @@
 
 Python code for estimating shut-in bottomhole pressure when a gauge stops above the target depth. A second part of the code compares gauge depths and helps choose wells for a further pressure measurement.
 
+## Repeat the field comparisons
+
+Version 1.1.0 adds two commands for the study inputs. Use `python prepare.py` to check the pressure measurements and the exact field assignments, then run `python reproduce.py --out outputs` to refit the models and write the results. These commands need the `inputs` folder from Supplement 3. See [Reproducing the study](REPRODUCING.md) for file definitions, units and checks. The example below runs independently of the study data.
+
 ## Try the models
 
 Download and unzip the source, then open a terminal in the folder containing `example.py`. Use a fresh Python environment with NumPy, SciPy and scikit-learn.
@@ -93,4 +97,4 @@ The first estimates include `model1` through `model4`, `local_gradient`, `reliab
 
 ## Scope
 
-The repository contains the model code, tests and a simulated example. The original well records, fitted models, manuscript and private files are excluded. Reproducing the field results requires the prepared study points and the original splits. Running the example demonstrates the calculations on simulated wells. Check model performance against local measurements before using these estimates in field decisions.
+This repository provides the model and analysis code, tests, and a simulated example. It excludes real well records and fitted models. The field analysis starts with prepared study inputs and the original well assignments in Supplement 3. Check performance against local measurements before applying the models to field decisions.

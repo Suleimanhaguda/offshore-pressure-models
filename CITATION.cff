@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "Please cite this software if you use the pressure models."
 type: software
 title: "Offshore pressure models"
-version: "1.0.0"
+version: "1.1.0"
 authors:
   - family-names: Hassan
     given-names: Suleiman
